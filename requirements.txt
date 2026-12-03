@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy
+matplotlib
+openai>=1.40
+python-dotenv
+jupyter
